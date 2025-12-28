@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 161 501" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-1301,-156)">
+        <g transform="matrix(0.17964,0,0,0.153551,0,0)">
+            <g id="Plunger" transform="matrix(4.02666,0,0,4.71079,3947.82,660.523)">
+                <g id="Handle" transform="matrix(-41.0965,371.049,386.306,42.7864,937.094,198.752)">
+                    <path d="M-0.256,-0.114L1.026,0.023C1.06,0.026 1.085,0.056 1.081,0.088C1.077,0.121 1.047,0.144 1.013,0.141L-0.27,0.004C-0.304,0.001 -0.328,-0.029 -0.325,-0.061C-0.321,-0.094 -0.29,-0.117 -0.256,-0.114Z" style="fill:url(#_Radial1);fill-rule:nonzero;"/>
+                </g>
+                <g id="Main">
+                    <g transform="matrix(-61.1556,69.6327,69.6327,61.1556,963.737,569.392)">
+                        <path d="M0.69,-0.417L1.002,-0.143L0.533,0.391L0.195,0.094C0.148,0.052 0.21,-0.09 0.337,-0.235C0.465,-0.38 0.627,-0.472 0.69,-0.417Z" style="fill:url(#_Radial2);fill-rule:nonzero;"/>
+                    </g>
+                    <g transform="matrix(-150.72,107.568,149.327,209.232,1020.86,657.373)">
+                        <path d="M0.313,-0.327C0.361,-0.35 0.479,-0.405 0.67,-0.379C0.89,-0.35 1.055,-0.234 1.1,-0.201C0.983,-0.127 0.851,-0.052 0.705,0.021C0.521,0.113 0.34,0.188 0.17,0.249C0.14,0.198 0.078,0.077 0.097,-0.057C0.12,-0.216 0.244,-0.292 0.298,-0.32C0.304,-0.323 0.309,-0.325 0.313,-0.327Z" style="fill:url(#_Radial3);fill-rule:nonzero;"/>
+                    </g>
+                    <g id="Bottom">
+                        <g transform="matrix(-144.592,74.3355,74.3355,144.592,998.078,690.192)">
+                            <path d="M1.1,-0.276C1.106,-0.265 1.108,-0.254 1.108,-0.241C1.109,-0.127 0.895,0.071 0.593,0.226C0.292,0.381 0.007,0.44 -0.086,0.373C-0.096,0.365 -0.104,0.357 -0.109,0.346C-0.163,0.241 0.064,0.017 0.398,-0.155C0.732,-0.327 1.046,-0.381 1.1,-0.276Z" style="fill:url(#_Radial4);fill-rule:nonzero;"/>
+                        </g>
+                        <g transform="matrix(4.26326e-14,142.545,142.545,-4.26326e-14,920.909,660.343)">
+                            <path d="M0.542,-0.709C0.659,-0.65 0.748,-0.329 0.748,0.057C0.748,0.444 0.659,0.764 0.542,0.823C0.426,0.764 0.337,0.444 0.337,0.057C0.337,-0.329 0.426,-0.65 0.542,-0.709Z" style="fill:url(#_Radial5);fill-rule:nonzero;"/>
+                        </g>
+                        <g transform="matrix(-7.10543e-15,80.6534,80.6534,7.10543e-15,937.755,719.302)">
+                            <ellipse cx="0.228" cy="-0.116" rx="0.233" ry="0.952" style="fill:url(#_Radial6);"/>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+    <defs>
+        <radialGradient id="_Radial1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.28542,0.032892,0.0356525,-1.28542,-0.284952,-0.010375)"><stop offset="0" style="stop-color:rgb(165,155,119);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(137,127,95);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(137,127,95);stop-opacity:1"/></radialGradient>
+        <radialGradient id="_Radial2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1,0,0,-1,0,-0.0816448)"><stop offset="0" style="stop-color:rgb(255,150,184);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(227,111,144);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(227,111,144);stop-opacity:1"/></radialGradient>
+        <radialGradient id="_Radial3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.44213,-0.233496,-0.20943,-1.2935,-0.442131,0.0777322)"><stop offset="0" style="stop-color:rgb(255,150,184);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(227,111,144);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(227,111,144);stop-opacity:1"/></radialGradient>
+        <radialGradient id="_Radial4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.44213,-0.233496,-0.20943,-1.2935,-0.442131,0.292438)"><stop offset="0" style="stop-color:rgb(255,150,184);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(250,130,164);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(250,130,164);stop-opacity:1"/></radialGradient>
+        <radialGradient id="_Radial5" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.451714,-1.38932,-1.24613,-0.405158,0.350732,1.06563)"><stop offset="0" style="stop-color:rgb(250,130,164);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(205,90,123);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(205,90,123);stop-opacity:1"/></radialGradient>
+        <radialGradient id="_Radial6" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.504205,-0.863584,-0.863584,-0.504205,0.0127248,0.0221642)"><stop offset="0" style="stop-color:rgb(205,90,123);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(183,70,103);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(183,70,103);stop-opacity:1"/></radialGradient>
+    </defs>
+</svg>

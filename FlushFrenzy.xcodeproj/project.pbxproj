@@ -1,0 +1,1193 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6520D21B2E9122AB0078DFB8 /* TelemetryDeck in Frameworks */ = {isa = PBXBuildFile; productRef = 6520D21A2E9122AB0078DFB8 /* TelemetryDeck */; };
+		653BB95F2E14937D00ADAE9E /* MCEmojiPicker in Frameworks */ = {isa = PBXBuildFile; productRef = 653BB95E2E14937D00ADAE9E /* MCEmojiPicker */; };
+		65E555072EF74BA900C129A5 /* LinearShadow in Frameworks */ = {isa = PBXBuildFile; productRef = 65E555062EF74BA900C129A5 /* LinearShadow */; };
+		65E5550A2EF74C2900C129A5 /* AudioWaveform in Frameworks */ = {isa = PBXBuildFile; productRef = 65E555092EF74C2900C129A5 /* AudioWaveform */; };
+		65E5550D2EF74C6300C129A5 /* SoundRecorder in Frameworks */ = {isa = PBXBuildFile; productRef = 65E5550C2EF74C6300C129A5 /* SoundRecorder */; };
+		65E555102EF74D0300C129A5 /* ButtonSlider in Frameworks */ = {isa = PBXBuildFile; productRef = 65E5550F2EF74D0300C129A5 /* ButtonSlider */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		6503DCA72E4E433600F4455D /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Brush;
+			dstSubfolderSpec = 7;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6503DCBF2E4E435400F4455D /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Paper;
+			dstSubfolderSpec = 7;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6503DCE92E4E436900F4455D /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Plunger;
+			dstSubfolderSpec = 7;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6503DD052E4E43B200F4455D /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Toilet;
+			dstSubfolderSpec = 7;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		656263392E8163F0007F7EF2 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 7;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		65D450952E1294DF0031BF38 /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "Fonts & License";
+			dstSubfolderSpec = 7;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		6583F2732E0ED9140003DEC1 /* FlushFrenzy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FlushFrenzy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		6583F28F2E0EDB270003DEC1 /* Exceptions for "FlushFrenzy" folder in "FlushFrenzy" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"*General/Model/Toilet/Sample sounds/Sample sound 0.m4a",
+				"*General/Model/Toilet/Sample sounds/Sample sound 1.m4a",
+				"*General/Resources/Fonts/Poetsen_One/Poetsen_One-OFL.txt",
+				"*General/Resources/Fonts/Poetsen_One/PoetsenOne-Regular.ttf",
+				"*General/Resources/Fonts/Sniglet/Sniglet-ExtraBold.ttf",
+				"*General/Resources/Fonts/Sniglet/Sniglet-OFL.txt",
+				"*General/Resources/Fonts/Sniglet/Sniglet-Regular.ttf",
+				"*General/Resources/Sounds/Brush/154369__semccab__toilet-scrub_combined.ahap",
+				"*General/Resources/Sounds/Brush/154369__semccab__toilet-scrub.wav",
+				"*General/Resources/Sounds/Brush/168010__gmarchisio__toilet-brush-cleaning_combined.ahap",
+				"*General/Resources/Sounds/Brush/168010__gmarchisio__toilet-brush-cleaning.wav",
+				"*General/Resources/Sounds/Brush/185775__txirimiri__toilet-brush_combined.ahap",
+				"*General/Resources/Sounds/Brush/185775__txirimiri__toilet-brush.wav",
+				"*General/Resources/Sounds/Brush/186483__jose908__toilet-cleanning-brush_combined.ahap",
+				"*General/Resources/Sounds/Brush/186483__jose908__toilet-cleanning-brush.wav",
+				"*General/Resources/Sounds/Brush/232538__arnaump__toilet-brush_combined.ahap",
+				"*General/Resources/Sounds/Brush/232538__arnaump__toilet-brush.wav",
+				"*General/Resources/Sounds/Brush/232772__deleted_user_3137935__brus_2_combined.ahap",
+				"*General/Resources/Sounds/Brush/232772__deleted_user_3137935__brus_2.wav",
+				"*General/Resources/Sounds/Brush/332666__reitanna__brush_combined.ahap",
+				"*General/Resources/Sounds/Brush/332666__reitanna__brush.wav",
+				"*General/Resources/Sounds/Brush/402985__berglindsi__toilet_cleaning_combined.ahap",
+				"*General/Resources/Sounds/Brush/402985__berglindsi__toilet_cleaning.wav",
+				"*General/Resources/Sounds/Brush/445554__lungimahlaresound__toilet-brush-scrubbing-bowlbathroom_combined.ahap",
+				"*General/Resources/Sounds/Brush/445554__lungimahlaresound__toilet-brush-scrubbing-bowlbathroom.wav",
+				"*General/Resources/Sounds/Brush/497949__16hpanskapsotovanela__12-toilet-brush-cleaning-short_combined.ahap",
+				"*General/Resources/Sounds/Brush/497949__16hpanskapsotovanela__12-toilet-brush-cleaning-short.wav",
+				"*General/Resources/Sounds/Brush/596520__eugeneeverett__toilet-roll_combined.ahap",
+				"*General/Resources/Sounds/Brush/596520__eugeneeverett__toilet-roll.wav",
+				"*General/Resources/Sounds/Brush/736051__maslovytygr__toilet-brush_combined.ahap",
+				"*General/Resources/Sounds/Brush/736051__maslovytygr__toilet-brush.wav",
+				"*General/Resources/Sounds/Brush/toilet-brush-cleaning-89384_combined.ahap",
+				"*General/Resources/Sounds/Brush/toilet-brush-cleaning-89384.wav",
+				"*General/Resources/Sounds/Burp/108926__soundcollectah__burp_combined.ahap",
+				"*General/Resources/Sounds/Burp/108926__soundcollectah__burp.wav",
+				"*General/Resources/Sounds/Burp/214451__aquachannel__loud-burp_combined.ahap",
+				"*General/Resources/Sounds/Burp/214451__aquachannel__loud-burp.wav",
+				"*General/Resources/Sounds/Burp/321048__misterderp__medium-belch_combined.ahap",
+				"*General/Resources/Sounds/Burp/321048__misterderp__medium-belch.wav",
+				"*General/Resources/Sounds/Burp/332913__latineedsgoodsounds__burp_combined.ahap",
+				"*General/Resources/Sounds/Burp/332913__latineedsgoodsounds__burp.wav",
+				"*General/Resources/Sounds/Burp/345746__philllchabbb__burp-01_combined.ahap",
+				"*General/Resources/Sounds/Burp/345746__philllchabbb__burp-01.wav",
+				"*General/Resources/Sounds/Burp/346022__sonicblu__the-loudest-belch_combined.ahap",
+				"*General/Resources/Sounds/Burp/346022__sonicblu__the-loudest-belch.wav",
+				"*General/Resources/Sounds/Burp/360371__voyager123456789__burp01_combined.ahap",
+				"*General/Resources/Sounds/Burp/360371__voyager123456789__burp01.wav",
+				"*General/Resources/Sounds/Burp/399752__tehteho__burp-10 (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/399752__tehteho__burp-10 (copy 2).wav",
+				"*General/Resources/Sounds/Burp/403350__pinmemo__loud-burp-from-woman (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/403350__pinmemo__loud-burp-from-woman (copy 2).wav",
+				"*General/Resources/Sounds/Burp/404502__fknscrub__burp (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/404502__fknscrub__burp (copy 2).wav",
+				"*General/Resources/Sounds/Burp/436397__kiyoshiakira__burps (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/436397__kiyoshiakira__burps (copy 2).wav",
+				"*General/Resources/Sounds/Burp/443969__florianreichelt__a-small-burp-with-a-closed-mouth (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/443969__florianreichelt__a-small-burp-with-a-closed-mouth (copy 2).wav",
+				"*General/Resources/Sounds/Burp/458460__prometheus888__burp (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/458460__prometheus888__burp (copy 2).wav",
+				"*General/Resources/Sounds/Burp/466759__phatcorns__burp-belch (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/466759__phatcorns__burp-belch (copy 2).wav",
+				"*General/Resources/Sounds/Burp/492761__darsycho__big-ol-belch-2_combined.ahap",
+				"*General/Resources/Sounds/Burp/492761__darsycho__big-ol-belch-2.wav",
+				"*General/Resources/Sounds/Burp/515796__ben_0815__big-belch (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/515796__ben_0815__big-belch (copy 2).wav",
+				"*General/Resources/Sounds/Burp/519987__andytremble__assorted-burps (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/519987__andytremble__assorted-burps (copy 2).wav",
+				"*General/Resources/Sounds/Burp/531558__mattfinarelli__belch1_combined.ahap",
+				"*General/Resources/Sounds/Burp/531558__mattfinarelli__belch1.wav",
+				"*General/Resources/Sounds/Burp/536464__cloud-10__burp-1_combined.ahap",
+				"*General/Resources/Sounds/Burp/536464__cloud-10__burp-1.wav",
+				"*General/Resources/Sounds/Burp/537083__alejandrodiaz17__loud-burps_combined.ahap",
+				"*General/Resources/Sounds/Burp/537083__alejandrodiaz17__loud-burps.wav",
+				"*General/Resources/Sounds/Burp/541602__thetgrodz__burp (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/541602__thetgrodz__burp (copy 2).wav",
+				"*General/Resources/Sounds/Burp/546018__torpidtv__beef-tortilla_combined.ahap",
+				"*General/Resources/Sounds/Burp/546018__torpidtv__beef-tortilla.wav",
+				"*General/Resources/Sounds/Burp/546257__magicjoshua__clean-burp-32bit-96khz (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/546257__magicjoshua__clean-burp-32bit-96khz (copy 2).wav",
+				"*General/Resources/Sounds/Burp/564228__njjjjjjjjjjjjjjjjjjjjjjjj__burp (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/564228__njjjjjjjjjjjjjjjjjjjjjjjj__burp (copy 2).wav",
+				"*General/Resources/Sounds/Burp/639107__phatcorns__burping-belching-burp-belch (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/639107__phatcorns__burping-belching-burp-belch (copy 2).wav",
+				"*General/Resources/Sounds/Burp/652253__frenkfurth__burping-riganje-001 (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/652253__frenkfurth__burping-riganje-001 (copy 2).wav",
+				"*General/Resources/Sounds/Burp/676968__johanhauskater__burp2_combined.ahap",
+				"*General/Resources/Sounds/Burp/676968__johanhauskater__burp2.wav",
+				"*General/Resources/Sounds/Burp/677170__emilyzitek__emily-burping_combined.ahap",
+				"*General/Resources/Sounds/Burp/677170__emilyzitek__emily-burping.wav",
+				"*General/Resources/Sounds/Burp/683053__phatcorns__loud-burp (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/683053__phatcorns__loud-burp (copy 2).wav",
+				"*General/Resources/Sounds/Burp/684064__melokacool__realistic-loud-burp-sound-fx (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/684064__melokacool__realistic-loud-burp-sound-fx (copy 2).wav",
+				"*General/Resources/Sounds/Burp/700172__belchmaster__belch_combined.ahap",
+				"*General/Resources/Sounds/Burp/700172__belchmaster__belch.wav",
+				"*General/Resources/Sounds/Burp/705040__dxrkclan__burp-01_combined.ahap",
+				"*General/Resources/Sounds/Burp/705040__dxrkclan__burp-01.wav",
+				"*General/Resources/Sounds/Burp/770348__elona_11__sudden-burp (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/770348__elona_11__sudden-burp (copy 2).wav",
+				"*General/Resources/Sounds/Burp/804995__lostpagoda__male-belches (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/804995__lostpagoda__male-belches (copy 2).wav",
+				"*General/Resources/Sounds/Burp/813244__rayce88__a-great-big-burp (copy 2)_combined.ahap",
+				"*General/Resources/Sounds/Burp/813244__rayce88__a-great-big-burp (copy 2).wav",
+				"*General/Resources/Sounds/Burp/wet-belch-38617_combined.ahap",
+				"*General/Resources/Sounds/Burp/wet-belch-38617.wav",
+				"*General/Resources/Sounds/Paper/153240__noemicp__paper-roll_combined.ahap",
+				"*General/Resources/Sounds/Paper/153240__noemicp__paper-roll.wav",
+				"*General/Resources/Sounds/Paper/185051__justeluis__scroll_combined.ahap",
+				"*General/Resources/Sounds/Paper/185051__justeluis__scroll.wav",
+				"*General/Resources/Sounds/Paper/186008__conradts__toilet-paper_combined.ahap",
+				"*General/Resources/Sounds/Paper/186008__conradts__toilet-paper.wav",
+				"*General/Resources/Sounds/Paper/186138__carlosramon__4-paper_combined.ahap",
+				"*General/Resources/Sounds/Paper/186138__carlosramon__4-paper.wav",
+				"*General/Resources/Sounds/Paper/209518__soundscape_leuphana__20131202_ripping-off-paper-towel_zoomh2nxy_combined.ahap",
+				"*General/Resources/Sounds/Paper/209518__soundscape_leuphana__20131202_ripping-off-paper-towel_zoomh2nxy.wav",
+				"*General/Resources/Sounds/Paper/210233__soundscape_leuphana__20131121_toilet-paper-packings-hitting-each-other_zoom_h2nxy_combined.ahap",
+				"*General/Resources/Sounds/Paper/210233__soundscape_leuphana__20131121_toilet-paper-packings-hitting-each-other_zoom_h2nxy.wav",
+				"*General/Resources/Sounds/Paper/232506__arnaump__bathroom-paper_combined.ahap",
+				"*General/Resources/Sounds/Paper/232506__arnaump__bathroom-paper.wav",
+				"*General/Resources/Sounds/Paper/232769__deleted_user_3137935__paper_1_combined.ahap",
+				"*General/Resources/Sounds/Paper/232769__deleted_user_3137935__paper_1.wav",
+				"*General/Resources/Sounds/Paper/233060__lukeupf__paperwc_combined.ahap",
+				"*General/Resources/Sounds/Paper/233060__lukeupf__paperwc.wav",
+				"*General/Resources/Sounds/Paper/238540__gutertonwav__klopapier_combined.ahap",
+				"*General/Resources/Sounds/Paper/238540__gutertonwav__klopapier.wav",
+				"*General/Resources/Sounds/Paper/258139__soundscape_humfak__20141119_toiletpaperholder_h2nextxy_combined.ahap",
+				"*General/Resources/Sounds/Paper/258139__soundscape_humfak__20141119_toiletpaperholder_h2nextxy.wav",
+				"*General/Resources/Sounds/Paper/334613__alegt06__bathroom_paperbath_combined.ahap",
+				"*General/Resources/Sounds/Paper/334613__alegt06__bathroom_paperbath.wav",
+				"*General/Resources/Sounds/Paper/337277__freeman213sg__toilet-paper-drop_combined.ahap",
+				"*General/Resources/Sounds/Paper/337277__freeman213sg__toilet-paper-drop.wav",
+				"*General/Resources/Sounds/Paper/365541__caitlin_100__toilet-paper_combined.ahap",
+				"*General/Resources/Sounds/Paper/365541__caitlin_100__toilet-paper.wav",
+				"*General/Resources/Sounds/Paper/404497__haratman__toilet-paper-ripping-sound-pack_combined.ahap",
+				"*General/Resources/Sounds/Paper/404497__haratman__toilet-paper-ripping-sound-pack.wav",
+				"*General/Resources/Sounds/Paper/427604__vinztromb__toiletpaper_combined.ahap",
+				"*General/Resources/Sounds/Paper/427604__vinztromb__toiletpaper.wav",
+				"*General/Resources/Sounds/Paper/461481__15hliskova_aneta__01-toilet-paper_combined.ahap",
+				"*General/Resources/Sounds/Paper/461481__15hliskova_aneta__01-toilet-paper.wav",
+				"*General/Resources/Sounds/Paper/512239__kijjaz__20190102-touching-the-toilet-paper_combined.ahap",
+				"*General/Resources/Sounds/Paper/512239__kijjaz__20190102-touching-the-toilet-paper.wav",
+				"*General/Resources/Sounds/Paper/646900__jdax88__papel-de-bano_combined.ahap",
+				"*General/Resources/Sounds/Paper/646900__jdax88__papel-de-bano.wav",
+				"*General/Resources/Sounds/Paper/734233__noisyredfox__tear2_combined.ahap",
+				"*General/Resources/Sounds/Paper/734233__noisyredfox__tear2.wav",
+				"*General/Resources/Sounds/Paper/20131121_toilet-paper-packings-hitting-each-other_zoom_h2nxy-105208_combined.ahap",
+				"*General/Resources/Sounds/Paper/20131121_toilet-paper-packings-hitting-each-other_zoom_h2nxy-105208.wav",
+				"*General/Resources/Sounds/Paper/toilet-paper-81292_combined.ahap",
+				"*General/Resources/Sounds/Paper/toilet-paper-81292.wav",
+				"*General/Resources/Sounds/Paper/toilet-paper-drop-82991_combined.ahap",
+				"*General/Resources/Sounds/Paper/toilet-paper-drop-82991.wav",
+				"*General/Resources/Sounds/Paper/toilet-paper-rolling-38229_combined.ahap",
+				"*General/Resources/Sounds/Paper/toilet-paper-rolling-38229.wav",
+				"*General/Resources/Sounds/Paper/toilet-roll-81229_combined.ahap",
+				"*General/Resources/Sounds/Paper/toilet-roll-81229.wav",
+				"*General/Resources/Sounds/Plunger/143968__yvessch__plumber_combined.ahap",
+				"*General/Resources/Sounds/Plunger/143968__yvessch__plumber.wav",
+				"*General/Resources/Sounds/Plunger/252026__madcowzack__toiletplunging_combined.ahap",
+				"*General/Resources/Sounds/Plunger/252026__madcowzack__toiletplunging.wav",
+				"*General/Resources/Sounds/Plunger/318637__boobaloo__plunger_combined.ahap",
+				"*General/Resources/Sounds/Plunger/318637__boobaloo__plunger.wav",
+				"*General/Resources/Sounds/Plunger/540784__tosha73__working-with-a-plunger-water-pipe-cleaning_combined.ahap",
+				"*General/Resources/Sounds/Plunger/540784__tosha73__working-with-a-plunger-water-pipe-cleaning.wav",
+				"*General/Resources/Sounds/Plunger/766868__zusisking__objplnge-int_plungertoilet_zus_owsfx_combined.ahap",
+				"*General/Resources/Sounds/Plunger/766868__zusisking__objplnge-int_plungertoilet_zus_owsfx.wav",
+				"*General/Resources/Sounds/Plunger/811417__designerschoice__watrplmb-samsung-galaxy-smartphone-cu_plunger-plungering-on-toilet_nicholas-judy_tdc_combined.ahap",
+				"*General/Resources/Sounds/Plunger/811417__designerschoice__watrplmb-samsung-galaxy-smartphone-cu_plunger-plungering-on-toilet_nicholas-judy_tdc.wav",
+				"*General/Resources/Sounds/Plunger/cleaning-with-plunger-336393_combined.ahap",
+				"*General/Resources/Sounds/Plunger/cleaning-with-plunger-336393.wav",
+				"*General/Resources/Sounds/Plunger/plumber2-106929_combined.ahap",
+				"*General/Resources/Sounds/Plunger/plumber2-106929.wav",
+				"*General/Resources/Sounds/Plunger/plunge1-41079_combined.ahap",
+				"*General/Resources/Sounds/Plunger/plunge1-41079.wav",
+				"*General/Resources/Sounds/Plunger/plunge2-41083_combined.ahap",
+				"*General/Resources/Sounds/Plunger/plunge2-41083.wav",
+				"*General/Resources/Sounds/Plunger/plunge3-96942_combined.ahap",
+				"*General/Resources/Sounds/Plunger/plunge3-96942.wav",
+				"*General/Resources/Sounds/Plunger/plunger-83925_combined.ahap",
+				"*General/Resources/Sounds/Plunger/plunger-83925.wav",
+				"*General/Resources/Sounds/Plunger/toiletplunging-32734_combined.ahap",
+				"*General/Resources/Sounds/Plunger/toiletplunging-32734.wav",
+				"*General/Resources/Sounds/Toilet/48430__angel_perez_grandi__toilet-santander_combined.ahap",
+				"*General/Resources/Sounds/Toilet/48430__angel_perez_grandi__toilet-santander.wav",
+				"*General/Resources/Sounds/Toilet/065392_long-wet-fart-54798_combined.ahap",
+				"*General/Resources/Sounds/Toilet/065392_long-wet-fart-54798.wav",
+				"*General/Resources/Sounds/Toilet/67171__jrssandoval__toilet-seat-down_combined.ahap",
+				"*General/Resources/Sounds/Toilet/67171__jrssandoval__toilet-seat-down.wav",
+				"*General/Resources/Sounds/Toilet/102912__janmussel__toiletflushwithroommono_combined.ahap",
+				"*General/Resources/Sounds/Toilet/102912__janmussel__toiletflushwithroommono.wav",
+				"*General/Resources/Sounds/Toilet/137249__xenognosis__toilet-reservoir-tank_combined.ahap",
+				"*General/Resources/Sounds/Toilet/137249__xenognosis__toilet-reservoir-tank.wav",
+				"*General/Resources/Sounds/Toilet/139066__diarchangeli__peeingtoiletflush_combined.ahap",
+				"*General/Resources/Sounds/Toilet/139066__diarchangeli__peeingtoiletflush.wav",
+				"*General/Resources/Sounds/Toilet/171564__hcamilo__hcamilo-toilet-sound_combined.ahap",
+				"*General/Resources/Sounds/Toilet/171564__hcamilo__hcamilo-toilet-sound.wav",
+				"*General/Resources/Sounds/Toilet/190691__leosalom__toilet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/190691__leosalom__toilet.wav",
+				"*General/Resources/Sounds/Toilet/213911__jakobhandersen__flushtoilet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/213911__jakobhandersen__flushtoilet.wav",
+				"*General/Resources/Sounds/Toilet/232537__arnaump__flush-toilet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/232537__arnaump__flush-toilet.wav",
+				"*General/Resources/Sounds/Toilet/242243__ehohnke__toiletflushlonger_combined.ahap",
+				"*General/Resources/Sounds/Toilet/242243__ehohnke__toiletflushlonger.wav",
+				"*General/Resources/Sounds/Toilet/265365__lmr9__toilet_flush_longer_combined.ahap",
+				"*General/Resources/Sounds/Toilet/265365__lmr9__toilet_flush_longer.wav",
+				"*General/Resources/Sounds/Toilet/267962__anagar__flushing-toilet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/267962__anagar__flushing-toilet.wav",
+				"*General/Resources/Sounds/Toilet/323637__krucifix444__toilet-flush-krucifix-productions-sound-effects_combined.ahap",
+				"*General/Resources/Sounds/Toilet/323637__krucifix444__toilet-flush-krucifix-productions-sound-effects.wav",
+				"*General/Resources/Sounds/Toilet/346061__martingunchev__flush_toilet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/346061__martingunchev__flush_toilet.wav",
+				"*General/Resources/Sounds/Toilet/365540__caitlin_100__toilet-flush_combined.ahap",
+				"*General/Resources/Sounds/Toilet/365540__caitlin_100__toilet-flush.wav",
+				"*General/Resources/Sounds/Toilet/381280__beeproductive__toilet-flush_combined.ahap",
+				"*General/Resources/Sounds/Toilet/381280__beeproductive__toilet-flush.wav",
+				"*General/Resources/Sounds/Toilet/412859__soundsforhim__toilet-flush_combined.ahap",
+				"*General/Resources/Sounds/Toilet/412859__soundsforhim__toilet-flush.wav",
+				"*General/Resources/Sounds/Toilet/417522__harveyism__long-toilet-flush_combined.ahap",
+				"*General/Resources/Sounds/Toilet/417522__harveyism__long-toilet-flush.wav",
+				"*General/Resources/Sounds/Toilet/420446__nice_audio__toilet-flush_combined.ahap",
+				"*General/Resources/Sounds/Toilet/420446__nice_audio__toilet-flush.wav",
+				"*General/Resources/Sounds/Toilet/488747__archos__bathroom-toilet-flush-d100-xy_combined.ahap",
+				"*General/Resources/Sounds/Toilet/488747__archos__bathroom-toilet-flush-d100-xy.wav",
+				"*General/Resources/Sounds/Toilet/506456__matthewsnatalie17__toilet-flushing_combined.ahap",
+				"*General/Resources/Sounds/Toilet/506456__matthewsnatalie17__toilet-flushing.wav",
+				"*General/Resources/Sounds/Toilet/506794__prometheus888__toilet_flush_combined.ahap",
+				"*General/Resources/Sounds/Toilet/506794__prometheus888__toilet_flush.wav",
+				"*General/Resources/Sounds/Toilet/507309__pws1503__toilet-flush_combined.ahap",
+				"*General/Resources/Sounds/Toilet/507309__pws1503__toilet-flush.wav",
+				"*General/Resources/Sounds/Toilet/507459__lartti__flushing-toilet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/507459__lartti__flushing-toilet.wav",
+				"*General/Resources/Sounds/Toilet/508654__margaridafragata__flush-the-toilet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/508654__margaridafragata__flush-the-toilet.wav",
+				"*General/Resources/Sounds/Toilet/516030__filmscore__in-flight-toilet-flush-on-commercial-jet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/516030__filmscore__in-flight-toilet-flush-on-commercial-jet.wav",
+				"*General/Resources/Sounds/Toilet/516031__filmscore__in-flight-toilet-flush-on-commercial-jet-2_combined.ahap",
+				"*General/Resources/Sounds/Toilet/516031__filmscore__in-flight-toilet-flush-on-commercial-jet-2.wav",
+				"*General/Resources/Sounds/Toilet/524279__lartti__flushing-toilet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/524279__lartti__flushing-toilet.wav",
+				"*General/Resources/Sounds/Toilet/614498__miacx__toilet-flush-inside_combined.ahap",
+				"*General/Resources/Sounds/Toilet/614498__miacx__toilet-flush-inside.wav",
+				"*General/Resources/Sounds/Toilet/625610__alexanderdanner__cruise-ship-bathroom-toilet-flush-open-close-after-flush-mono-01_combined.ahap",
+				"*General/Resources/Sounds/Toilet/625610__alexanderdanner__cruise-ship-bathroom-toilet-flush-open-close-after-flush-mono-01.wav",
+				"*General/Resources/Sounds/Toilet/711431__csigusz_foxoup__flushing-toilet-filling-tank_combined.ahap",
+				"*General/Resources/Sounds/Toilet/711431__csigusz_foxoup__flushing-toilet-filling-tank.wav",
+				"*General/Resources/Sounds/Toilet/770559__cooooolguy69__toilet-flushing_combined.ahap",
+				"*General/Resources/Sounds/Toilet/770559__cooooolguy69__toilet-flushing.wav",
+				"*General/Resources/Sounds/Toilet/776528__frenkfurth__flush-wc-toilete-1_combined.ahap",
+				"*General/Resources/Sounds/Toilet/776528__frenkfurth__flush-wc-toilete-1.wav",
+				"*General/Resources/Sounds/Toilet/776529__frenkfurth__flush-wc-toilete-2_combined.ahap",
+				"*General/Resources/Sounds/Toilet/776529__frenkfurth__flush-wc-toilete-2.wav",
+				"*General/Resources/Sounds/Toilet/776531__frenkfurth__flush-wc-toilete-4_combined.ahap",
+				"*General/Resources/Sounds/Toilet/776531__frenkfurth__flush-wc-toilete-4.wav",
+				"*General/Resources/Sounds/Toilet/authentic-fart-36021_combined.ahap",
+				"*General/Resources/Sounds/Toilet/authentic-fart-36021.wav",
+				"*General/Resources/Sounds/Toilet/behind-doors-toilet-flush-196151_combined.ahap",
+				"*General/Resources/Sounds/Toilet/behind-doors-toilet-flush-196151.wav",
+				"*General/Resources/Sounds/Toilet/best-arm-fart-68767_combined.ahap",
+				"*General/Resources/Sounds/Toilet/best-arm-fart-68767.wav",
+				"*General/Resources/Sounds/Toilet/body_urination_peeing_loud-92412_combined.ahap",
+				"*General/Resources/Sounds/Toilet/body_urination_peeing_loud-92412.wav",
+				"*General/Resources/Sounds/Toilet/cloud-fart-100444_combined.ahap",
+				"*General/Resources/Sounds/Toilet/cloud-fart-100444.wav",
+				"*General/Resources/Sounds/Toilet/fart-1-228241_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-1-228241.wav",
+				"*General/Resources/Sounds/Toilet/fart-2-100031_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-2-100031.wav",
+				"*General/Resources/Sounds/Toilet/fart-2-228242_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-2-228242.wav",
+				"*General/Resources/Sounds/Toilet/fart-3-89567_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-3-89567.wav",
+				"*General/Resources/Sounds/Toilet/fart-3-228243_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-3-228243.wav",
+				"*General/Resources/Sounds/Toilet/fart-4-228244_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-4-228244.wav",
+				"*General/Resources/Sounds/Toilet/fart-5-228245_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-5-228245.wav",
+				"*General/Resources/Sounds/Toilet/fart-6-228246_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-6-228246.wav",
+				"*General/Resources/Sounds/Toilet/fart-7-228247_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-7-228247.wav",
+				"*General/Resources/Sounds/Toilet/fart-8-228248_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-8-228248.wav",
+				"*General/Resources/Sounds/Toilet/fart-9-228249_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-9-228249.wav",
+				"*General/Resources/Sounds/Toilet/fart-10-228250_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-10-228250.wav",
+				"*General/Resources/Sounds/Toilet/fart-83471_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-83471.wav",
+				"*General/Resources/Sounds/Toilet/fart-91011_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-91011.wav",
+				"*General/Resources/Sounds/Toilet/fart-107648_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-107648.wav",
+				"*General/Resources/Sounds/Toilet/fart-145914_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-145914.wav",
+				"*General/Resources/Sounds/Toilet/fart-313525_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-313525.wav",
+				"*General/Resources/Sounds/Toilet/fart-noises-83359_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-noises-83359.wav",
+				"*General/Resources/Sounds/Toilet/fart-sound-42522_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-sound-42522.wav",
+				"*General/Resources/Sounds/Toilet/fart-sounds-1-143883_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-sounds-1-143883.wav",
+				"*General/Resources/Sounds/Toilet/fart-squeeze-60793_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fart-squeeze-60793.wav",
+				"*General/Resources/Sounds/Toilet/fartbumtrumpetpoop-99028_combined.ahap",
+				"*General/Resources/Sounds/Toilet/fartbumtrumpetpoop-99028.wav",
+				"*General/Resources/Sounds/Toilet/farts-70384_combined.ahap",
+				"*General/Resources/Sounds/Toilet/farts-70384.wav",
+				"*General/Resources/Sounds/Toilet/female-peeing-0144-62419_combined.ahap",
+				"*General/Resources/Sounds/Toilet/female-peeing-0144-62419.wav",
+				"*General/Resources/Sounds/Toilet/female-peeing-0236-25921_combined.ahap",
+				"*General/Resources/Sounds/Toilet/female-peeing-0236-25921.wav",
+				"*General/Resources/Sounds/Toilet/flush-toilet-lid-down-68571_combined.ahap",
+				"*General/Resources/Sounds/Toilet/flush-toilet-lid-down-68571.wav",
+				"*General/Resources/Sounds/Toilet/flushed-toilet-28116_combined.ahap",
+				"*General/Resources/Sounds/Toilet/flushed-toilet-28116.wav",
+				"*General/Resources/Sounds/Toilet/flushing-the-toilet-103409_combined.ahap",
+				"*General/Resources/Sounds/Toilet/flushing-the-toilet-103409.wav",
+				"*General/Resources/Sounds/Toilet/foley-toilet-flush-without-tank-refill-238004_combined.ahap",
+				"*General/Resources/Sounds/Toilet/foley-toilet-flush-without-tank-refill-238004.wav",
+				"*General/Resources/Sounds/Toilet/funny-fart-88611_combined.ahap",
+				"*General/Resources/Sounds/Toilet/funny-fart-88611.wav",
+				"*General/Resources/Sounds/Toilet/funny-fart-216687_combined.ahap",
+				"*General/Resources/Sounds/Toilet/funny-fart-216687.wav",
+				"*General/Resources/Sounds/Toilet/funny-short-comedy-fart-sound-effect-318912_combined.ahap",
+				"*General/Resources/Sounds/Toilet/funny-short-comedy-fart-sound-effect-318912.wav",
+				"*General/Resources/Sounds/Toilet/home-toilet-20472_combined.ahap",
+				"*General/Resources/Sounds/Toilet/home-toilet-20472.wav",
+				"*General/Resources/Sounds/Toilet/homemade-fart-90573_combined.ahap",
+				"*General/Resources/Sounds/Toilet/homemade-fart-90573.wav",
+				"*General/Resources/Sounds/Toilet/hospital-toilet-flush-77570_combined.ahap",
+				"*General/Resources/Sounds/Toilet/hospital-toilet-flush-77570.wav",
+				"*General/Resources/Sounds/Toilet/huge-fart-89723_combined.ahap",
+				"*General/Resources/Sounds/Toilet/huge-fart-89723.wav",
+				"*General/Resources/Sounds/Toilet/human-sounds-fart-2-80367_combined.ahap",
+				"*General/Resources/Sounds/Toilet/human-sounds-fart-2-80367.wav",
+				"*General/Resources/Sounds/Toilet/long-fart-farting-80351_combined.ahap",
+				"*General/Resources/Sounds/Toilet/long-fart-farting-80351.wav",
+				"*General/Resources/Sounds/Toilet/long-piss-65815_combined.ahap",
+				"*General/Resources/Sounds/Toilet/long-piss-65815.wav",
+				"*General/Resources/Sounds/Toilet/long-wet-fart-42675_combined.ahap",
+				"*General/Resources/Sounds/Toilet/long-wet-fart-42675.wav",
+				"*General/Resources/Sounds/Toilet/loud_fart-02-265487_combined.ahap",
+				"*General/Resources/Sounds/Toilet/loud_fart-02-265487.wav",
+				"*General/Resources/Sounds/Toilet/pee-0055-37549_combined.ahap",
+				"*General/Resources/Sounds/Toilet/pee-0055-37549.wav",
+				"*General/Resources/Sounds/Toilet/pee-0061-37509_combined.ahap",
+				"*General/Resources/Sounds/Toilet/pee-0061-37509.wav",
+				"*General/Resources/Sounds/Toilet/peeing-88718_combined.ahap",
+				"*General/Resources/Sounds/Toilet/peeing-88718.wav",
+				"*General/Resources/Sounds/Toilet/peeing-in-a-puddle-74465_combined.ahap",
+				"*General/Resources/Sounds/Toilet/peeing-in-a-puddle-74465.wav",
+				"*General/Resources/Sounds/Toilet/peeing-in-a-toilet-81317_combined.ahap",
+				"*General/Resources/Sounds/Toilet/peeing-in-a-toilet-81317.wav",
+				"*General/Resources/Sounds/Toilet/peeing-into-a-tiolet-90102_combined.ahap",
+				"*General/Resources/Sounds/Toilet/peeing-into-a-tiolet-90102.wav",
+				"*General/Resources/Sounds/Toilet/peeing-sound-effect-67079_combined.ahap",
+				"*General/Resources/Sounds/Toilet/peeing-sound-effect-67079.wav",
+				"*General/Resources/Sounds/Toilet/proud-fart-288263_combined.ahap",
+				"*General/Resources/Sounds/Toilet/proud-fart-288263.wav",
+				"*General/Resources/Sounds/Toilet/retro-fart-104576_combined.ahap",
+				"*General/Resources/Sounds/Toilet/retro-fart-104576.wav",
+				"*General/Resources/Sounds/Toilet/riser-masterclass-346111_combined.ahap",
+				"*General/Resources/Sounds/Toilet/riser-masterclass-346111.wav",
+				"*General/Resources/Sounds/Toilet/short-echo-fart-185251_combined.ahap",
+				"*General/Resources/Sounds/Toilet/short-echo-fart-185251.wav",
+				"*General/Resources/Sounds/Toilet/short-fart-185140_combined.ahap",
+				"*General/Resources/Sounds/Toilet/short-fart-185140.wav",
+				"*General/Resources/Sounds/Toilet/small-fart-80577_combined.ahap",
+				"*General/Resources/Sounds/Toilet/small-fart-80577.wav",
+				"*General/Resources/Sounds/Toilet/testical-fart-101735_combined.ahap",
+				"*General/Resources/Sounds/Toilet/testical-fart-101735.wav",
+				"*General/Resources/Sounds/Toilet/toilet-4-342246_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-4-342246.wav",
+				"*General/Resources/Sounds/Toilet/toilet-93500_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-93500.wav",
+				"*General/Resources/Sounds/Toilet/toilet-flush-29824_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-flush-29824.wav",
+				"*General/Resources/Sounds/Toilet/toilet-flush-40928_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-flush-40928.wav",
+				"*General/Resources/Sounds/Toilet/toilet-flush-67597_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-flush-67597.wav",
+				"*General/Resources/Sounds/Toilet/toilet-flush-106040_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-flush-106040.wav",
+				"*General/Resources/Sounds/Toilet/toilet-flush-sound-effect-221387_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-flush-sound-effect-221387.wav",
+				"*General/Resources/Sounds/Toilet/toilet-flushing-7059_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-flushing-7059.wav",
+				"*General/Resources/Sounds/Toilet/toilet-flushing-267114_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-flushing-267114.wav",
+				"*General/Resources/Sounds/Toilet/toilet-flushing-362033_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-flushing-362033.wav",
+				"*General/Resources/Sounds/Toilet/triple-rude-fart-raspberry-sounds-140924_combined.ahap",
+				"*General/Resources/Sounds/Toilet/triple-rude-fart-raspberry-sounds-140924.wav",
+				"*General/Resources/Sounds/Toilet/ultimate-fart-sound-310131_combined.ahap",
+				"*General/Resources/Sounds/Toilet/ultimate-fart-sound-310131.wav",
+				"*General/Resources/Sounds/Toilet/urination-77610_combined.ahap",
+				"*General/Resources/Sounds/Toilet/urination-77610.wav",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-003-11981_combined.ahap",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-003-11981.wav",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-004-11869_combined.ahap",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-004-11869.wav",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-008-12101_combined.ahap",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-008-12101.wav",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-015-12102_combined.ahap",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-015-12102.wav",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-022-12155_combined.ahap",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-022-12155.wav",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-026-12156_combined.ahap",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-026-12156.wav",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-042-12381_combined.ahap",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-042-12381.wav",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-043-12382_combined.ahap",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-043-12382.wav",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-044-12226_combined.ahap",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-044-12226.wav",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-110-12597_combined.ahap",
+				"*General/Resources/Sounds/Toilet/vegan-fart-voice-110-12597.wav",
+				"*General/Resources/Sounds/Toilet/wet-fart-6139_combined.ahap",
+				"*General/Resources/Sounds/Toilet/wet-fart-6139.wav",
+				"*General/Resources/Sounds/Toilet/wet-fart-335478_combined.ahap",
+				"*General/Resources/Sounds/Toilet/wet-fart-335478.wav",
+				"*General/Resources/Sounds/Toilet/woman-peeing-0115-62518_combined.ahap",
+				"*General/Resources/Sounds/Toilet/woman-peeing-0115-62518.wav",
+				Info.plist,
+			);
+			target = 6583F2722E0ED9140003DEC1 /* FlushFrenzy */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+		6562633C2E8163FC007F7EF2 /* Exceptions for "FlushFrenzy" folder in "Copy Files" phase from "FlushFrenzy" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 656263392E8163F0007F7EF2 /* CopyFiles */;
+			membershipExceptions = (
+				"*General/Model/Toilet/Sample sounds/Sample sound 0.m4a",
+				"*General/Model/Toilet/Sample sounds/Sample sound 1.m4a",
+			);
+		};
+		65B52B4C2E6D956800105217 /* Exceptions for "FlushFrenzy" folder in "Copy Files" phase from "FlushFrenzy" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 6503DCA72E4E433600F4455D /* CopyFiles */;
+			membershipExceptions = (
+				"*General/Resources/Sounds/Brush/168010__gmarchisio__toilet-brush-cleaning_combined.ahap",
+				"*General/Resources/Sounds/Brush/168010__gmarchisio__toilet-brush-cleaning.wav",
+				"*General/Resources/Sounds/Brush/185775__txirimiri__toilet-brush_combined.ahap",
+				"*General/Resources/Sounds/Brush/185775__txirimiri__toilet-brush.wav",
+				"*General/Resources/Sounds/Brush/186483__jose908__toilet-cleanning-brush_combined.ahap",
+				"*General/Resources/Sounds/Brush/186483__jose908__toilet-cleanning-brush.wav",
+				"*General/Resources/Sounds/Brush/232538__arnaump__toilet-brush_combined.ahap",
+				"*General/Resources/Sounds/Brush/232538__arnaump__toilet-brush.wav",
+				"*General/Resources/Sounds/Brush/332666__reitanna__brush_combined.ahap",
+				"*General/Resources/Sounds/Brush/332666__reitanna__brush.wav",
+				"*General/Resources/Sounds/Brush/445554__lungimahlaresound__toilet-brush-scrubbing-bowlbathroom_combined.ahap",
+				"*General/Resources/Sounds/Brush/445554__lungimahlaresound__toilet-brush-scrubbing-bowlbathroom.wav",
+				"*General/Resources/Sounds/Brush/497949__16hpanskapsotovanela__12-toilet-brush-cleaning-short_combined.ahap",
+				"*General/Resources/Sounds/Brush/497949__16hpanskapsotovanela__12-toilet-brush-cleaning-short.wav",
+				"*General/Resources/Sounds/Brush/736051__maslovytygr__toilet-brush_combined.ahap",
+				"*General/Resources/Sounds/Brush/736051__maslovytygr__toilet-brush.wav",
+				"*General/Resources/Sounds/Brush/toilet-brush-cleaning-89384_combined.ahap",
+				"*General/Resources/Sounds/Brush/toilet-brush-cleaning-89384.wav",
+			);
+		};
+		65B52B752E6D957700105217 /* Exceptions for "FlushFrenzy" folder in "Copy Files" phase from "FlushFrenzy" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 6503DCBF2E4E435400F4455D /* CopyFiles */;
+			membershipExceptions = (
+				"*General/Resources/Sounds/Paper/153240__noemicp__paper-roll_combined.ahap",
+				"*General/Resources/Sounds/Paper/153240__noemicp__paper-roll.wav",
+				"*General/Resources/Sounds/Paper/186008__conradts__toilet-paper_combined.ahap",
+				"*General/Resources/Sounds/Paper/186008__conradts__toilet-paper.wav",
+				"*General/Resources/Sounds/Paper/186138__carlosramon__4-paper_combined.ahap",
+				"*General/Resources/Sounds/Paper/186138__carlosramon__4-paper.wav",
+				"*General/Resources/Sounds/Paper/209518__soundscape_leuphana__20131202_ripping-off-paper-towel_zoomh2nxy_combined.ahap",
+				"*General/Resources/Sounds/Paper/209518__soundscape_leuphana__20131202_ripping-off-paper-towel_zoomh2nxy.wav",
+				"*General/Resources/Sounds/Paper/210233__soundscape_leuphana__20131121_toilet-paper-packings-hitting-each-other_zoom_h2nxy_combined.ahap",
+				"*General/Resources/Sounds/Paper/210233__soundscape_leuphana__20131121_toilet-paper-packings-hitting-each-other_zoom_h2nxy.wav",
+				"*General/Resources/Sounds/Paper/232506__arnaump__bathroom-paper_combined.ahap",
+				"*General/Resources/Sounds/Paper/232506__arnaump__bathroom-paper.wav",
+				"*General/Resources/Sounds/Paper/232769__deleted_user_3137935__paper_1_combined.ahap",
+				"*General/Resources/Sounds/Paper/232769__deleted_user_3137935__paper_1.wav",
+				"*General/Resources/Sounds/Paper/233060__lukeupf__paperwc_combined.ahap",
+				"*General/Resources/Sounds/Paper/233060__lukeupf__paperwc.wav",
+				"*General/Resources/Sounds/Paper/258139__soundscape_humfak__20141119_toiletpaperholder_h2nextxy_combined.ahap",
+				"*General/Resources/Sounds/Paper/258139__soundscape_humfak__20141119_toiletpaperholder_h2nextxy.wav",
+				"*General/Resources/Sounds/Paper/334613__alegt06__bathroom_paperbath_combined.ahap",
+				"*General/Resources/Sounds/Paper/334613__alegt06__bathroom_paperbath.wav",
+				"*General/Resources/Sounds/Paper/337277__freeman213sg__toilet-paper-drop_combined.ahap",
+				"*General/Resources/Sounds/Paper/337277__freeman213sg__toilet-paper-drop.wav",
+				"*General/Resources/Sounds/Paper/365541__caitlin_100__toilet-paper_combined.ahap",
+				"*General/Resources/Sounds/Paper/365541__caitlin_100__toilet-paper.wav",
+				"*General/Resources/Sounds/Paper/404497__haratman__toilet-paper-ripping-sound-pack_combined.ahap",
+				"*General/Resources/Sounds/Paper/404497__haratman__toilet-paper-ripping-sound-pack.wav",
+				"*General/Resources/Sounds/Paper/427604__vinztromb__toiletpaper_combined.ahap",
+				"*General/Resources/Sounds/Paper/427604__vinztromb__toiletpaper.wav",
+				"*General/Resources/Sounds/Paper/461481__15hliskova_aneta__01-toilet-paper_combined.ahap",
+				"*General/Resources/Sounds/Paper/461481__15hliskova_aneta__01-toilet-paper.wav",
+				"*General/Resources/Sounds/Paper/512239__kijjaz__20190102-touching-the-toilet-paper_combined.ahap",
+				"*General/Resources/Sounds/Paper/512239__kijjaz__20190102-touching-the-toilet-paper.wav",
+				"*General/Resources/Sounds/Paper/20131121_toilet-paper-packings-hitting-each-other_zoom_h2nxy-105208_combined.ahap",
+				"*General/Resources/Sounds/Paper/20131121_toilet-paper-packings-hitting-each-other_zoom_h2nxy-105208.wav",
+				"*General/Resources/Sounds/Paper/toilet-paper-81292_combined.ahap",
+				"*General/Resources/Sounds/Paper/toilet-paper-81292.wav",
+				"*General/Resources/Sounds/Paper/toilet-paper-drop-82991_combined.ahap",
+				"*General/Resources/Sounds/Paper/toilet-paper-drop-82991.wav",
+				"*General/Resources/Sounds/Paper/toilet-paper-rolling-38229_combined.ahap",
+				"*General/Resources/Sounds/Paper/toilet-paper-rolling-38229.wav",
+			);
+		};
+		65B52B822E6D958300105217 /* Exceptions for "FlushFrenzy" folder in "Copy Files" phase from "FlushFrenzy" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 6503DCE92E4E436900F4455D /* CopyFiles */;
+			membershipExceptions = (
+				"*General/Resources/Sounds/Plunger/318637__boobaloo__plunger_combined.ahap",
+				"*General/Resources/Sounds/Plunger/318637__boobaloo__plunger.wav",
+				"*General/Resources/Sounds/Plunger/540784__tosha73__working-with-a-plunger-water-pipe-cleaning_combined.ahap",
+				"*General/Resources/Sounds/Plunger/540784__tosha73__working-with-a-plunger-water-pipe-cleaning.wav",
+				"*General/Resources/Sounds/Plunger/766868__zusisking__objplnge-int_plungertoilet_zus_owsfx_combined.ahap",
+				"*General/Resources/Sounds/Plunger/766868__zusisking__objplnge-int_plungertoilet_zus_owsfx.wav",
+				"*General/Resources/Sounds/Plunger/811417__designerschoice__watrplmb-samsung-galaxy-smartphone-cu_plunger-plungering-on-toilet_nicholas-judy_tdc_combined.ahap",
+				"*General/Resources/Sounds/Plunger/811417__designerschoice__watrplmb-samsung-galaxy-smartphone-cu_plunger-plungering-on-toilet_nicholas-judy_tdc.wav",
+				"*General/Resources/Sounds/Plunger/cleaning-with-plunger-336393_combined.ahap",
+				"*General/Resources/Sounds/Plunger/cleaning-with-plunger-336393.wav",
+				"*General/Resources/Sounds/Plunger/plunger-83925_combined.ahap",
+				"*General/Resources/Sounds/Plunger/plunger-83925.wav",
+			);
+		};
+		65B52BED2E6D959500105217 /* Exceptions for "FlushFrenzy" folder in "Copy Files" phase from "FlushFrenzy" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 6503DD052E4E43B200F4455D /* CopyFiles */;
+			membershipExceptions = (
+				"*General/Resources/Sounds/Toilet/48430__angel_perez_grandi__toilet-santander_combined.ahap",
+				"*General/Resources/Sounds/Toilet/48430__angel_perez_grandi__toilet-santander.wav",
+				"*General/Resources/Sounds/Toilet/67171__jrssandoval__toilet-seat-down_combined.ahap",
+				"*General/Resources/Sounds/Toilet/67171__jrssandoval__toilet-seat-down.wav",
+				"*General/Resources/Sounds/Toilet/102912__janmussel__toiletflushwithroommono_combined.ahap",
+				"*General/Resources/Sounds/Toilet/102912__janmussel__toiletflushwithroommono.wav",
+				"*General/Resources/Sounds/Toilet/137249__xenognosis__toilet-reservoir-tank_combined.ahap",
+				"*General/Resources/Sounds/Toilet/137249__xenognosis__toilet-reservoir-tank.wav",
+				"*General/Resources/Sounds/Toilet/139066__diarchangeli__peeingtoiletflush_combined.ahap",
+				"*General/Resources/Sounds/Toilet/139066__diarchangeli__peeingtoiletflush.wav",
+				"*General/Resources/Sounds/Toilet/171564__hcamilo__hcamilo-toilet-sound_combined.ahap",
+				"*General/Resources/Sounds/Toilet/171564__hcamilo__hcamilo-toilet-sound.wav",
+				"*General/Resources/Sounds/Toilet/190691__leosalom__toilet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/190691__leosalom__toilet.wav",
+				"*General/Resources/Sounds/Toilet/213911__jakobhandersen__flushtoilet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/213911__jakobhandersen__flushtoilet.wav",
+				"*General/Resources/Sounds/Toilet/232537__arnaump__flush-toilet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/232537__arnaump__flush-toilet.wav",
+				"*General/Resources/Sounds/Toilet/242243__ehohnke__toiletflushlonger_combined.ahap",
+				"*General/Resources/Sounds/Toilet/242243__ehohnke__toiletflushlonger.wav",
+				"*General/Resources/Sounds/Toilet/265365__lmr9__toilet_flush_longer_combined.ahap",
+				"*General/Resources/Sounds/Toilet/265365__lmr9__toilet_flush_longer.wav",
+				"*General/Resources/Sounds/Toilet/267962__anagar__flushing-toilet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/267962__anagar__flushing-toilet.wav",
+				"*General/Resources/Sounds/Toilet/323637__krucifix444__toilet-flush-krucifix-productions-sound-effects_combined.ahap",
+				"*General/Resources/Sounds/Toilet/323637__krucifix444__toilet-flush-krucifix-productions-sound-effects.wav",
+				"*General/Resources/Sounds/Toilet/346061__martingunchev__flush_toilet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/346061__martingunchev__flush_toilet.wav",
+				"*General/Resources/Sounds/Toilet/365540__caitlin_100__toilet-flush_combined.ahap",
+				"*General/Resources/Sounds/Toilet/365540__caitlin_100__toilet-flush.wav",
+				"*General/Resources/Sounds/Toilet/381280__beeproductive__toilet-flush_combined.ahap",
+				"*General/Resources/Sounds/Toilet/381280__beeproductive__toilet-flush.wav",
+				"*General/Resources/Sounds/Toilet/412859__soundsforhim__toilet-flush_combined.ahap",
+				"*General/Resources/Sounds/Toilet/412859__soundsforhim__toilet-flush.wav",
+				"*General/Resources/Sounds/Toilet/417522__harveyism__long-toilet-flush_combined.ahap",
+				"*General/Resources/Sounds/Toilet/417522__harveyism__long-toilet-flush.wav",
+				"*General/Resources/Sounds/Toilet/420446__nice_audio__toilet-flush_combined.ahap",
+				"*General/Resources/Sounds/Toilet/420446__nice_audio__toilet-flush.wav",
+				"*General/Resources/Sounds/Toilet/488747__archos__bathroom-toilet-flush-d100-xy_combined.ahap",
+				"*General/Resources/Sounds/Toilet/488747__archos__bathroom-toilet-flush-d100-xy.wav",
+				"*General/Resources/Sounds/Toilet/506456__matthewsnatalie17__toilet-flushing_combined.ahap",
+				"*General/Resources/Sounds/Toilet/506456__matthewsnatalie17__toilet-flushing.wav",
+				"*General/Resources/Sounds/Toilet/506794__prometheus888__toilet_flush_combined.ahap",
+				"*General/Resources/Sounds/Toilet/506794__prometheus888__toilet_flush.wav",
+				"*General/Resources/Sounds/Toilet/507309__pws1503__toilet-flush_combined.ahap",
+				"*General/Resources/Sounds/Toilet/507309__pws1503__toilet-flush.wav",
+				"*General/Resources/Sounds/Toilet/507459__lartti__flushing-toilet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/507459__lartti__flushing-toilet.wav",
+				"*General/Resources/Sounds/Toilet/508654__margaridafragata__flush-the-toilet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/508654__margaridafragata__flush-the-toilet.wav",
+				"*General/Resources/Sounds/Toilet/516030__filmscore__in-flight-toilet-flush-on-commercial-jet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/516030__filmscore__in-flight-toilet-flush-on-commercial-jet.wav",
+				"*General/Resources/Sounds/Toilet/516031__filmscore__in-flight-toilet-flush-on-commercial-jet-2_combined.ahap",
+				"*General/Resources/Sounds/Toilet/516031__filmscore__in-flight-toilet-flush-on-commercial-jet-2.wav",
+				"*General/Resources/Sounds/Toilet/524279__lartti__flushing-toilet_combined.ahap",
+				"*General/Resources/Sounds/Toilet/524279__lartti__flushing-toilet.wav",
+				"*General/Resources/Sounds/Toilet/614498__miacx__toilet-flush-inside_combined.ahap",
+				"*General/Resources/Sounds/Toilet/614498__miacx__toilet-flush-inside.wav",
+				"*General/Resources/Sounds/Toilet/625610__alexanderdanner__cruise-ship-bathroom-toilet-flush-open-close-after-flush-mono-01_combined.ahap",
+				"*General/Resources/Sounds/Toilet/625610__alexanderdanner__cruise-ship-bathroom-toilet-flush-open-close-after-flush-mono-01.wav",
+				"*General/Resources/Sounds/Toilet/711431__csigusz_foxoup__flushing-toilet-filling-tank_combined.ahap",
+				"*General/Resources/Sounds/Toilet/711431__csigusz_foxoup__flushing-toilet-filling-tank.wav",
+				"*General/Resources/Sounds/Toilet/770559__cooooolguy69__toilet-flushing_combined.ahap",
+				"*General/Resources/Sounds/Toilet/770559__cooooolguy69__toilet-flushing.wav",
+				"*General/Resources/Sounds/Toilet/776528__frenkfurth__flush-wc-toilete-1_combined.ahap",
+				"*General/Resources/Sounds/Toilet/776528__frenkfurth__flush-wc-toilete-1.wav",
+				"*General/Resources/Sounds/Toilet/776529__frenkfurth__flush-wc-toilete-2_combined.ahap",
+				"*General/Resources/Sounds/Toilet/776529__frenkfurth__flush-wc-toilete-2.wav",
+				"*General/Resources/Sounds/Toilet/776531__frenkfurth__flush-wc-toilete-4_combined.ahap",
+				"*General/Resources/Sounds/Toilet/776531__frenkfurth__flush-wc-toilete-4.wav",
+				"*General/Resources/Sounds/Toilet/behind-doors-toilet-flush-196151_combined.ahap",
+				"*General/Resources/Sounds/Toilet/behind-doors-toilet-flush-196151.wav",
+				"*General/Resources/Sounds/Toilet/flush-toilet-lid-down-68571_combined.ahap",
+				"*General/Resources/Sounds/Toilet/flush-toilet-lid-down-68571.wav",
+				"*General/Resources/Sounds/Toilet/flushed-toilet-28116_combined.ahap",
+				"*General/Resources/Sounds/Toilet/flushed-toilet-28116.wav",
+				"*General/Resources/Sounds/Toilet/flushing-the-toilet-103409_combined.ahap",
+				"*General/Resources/Sounds/Toilet/flushing-the-toilet-103409.wav",
+				"*General/Resources/Sounds/Toilet/foley-toilet-flush-without-tank-refill-238004_combined.ahap",
+				"*General/Resources/Sounds/Toilet/foley-toilet-flush-without-tank-refill-238004.wav",
+				"*General/Resources/Sounds/Toilet/home-toilet-20472_combined.ahap",
+				"*General/Resources/Sounds/Toilet/home-toilet-20472.wav",
+				"*General/Resources/Sounds/Toilet/hospital-toilet-flush-77570_combined.ahap",
+				"*General/Resources/Sounds/Toilet/hospital-toilet-flush-77570.wav",
+				"*General/Resources/Sounds/Toilet/peeing-in-a-toilet-81317_combined.ahap",
+				"*General/Resources/Sounds/Toilet/peeing-in-a-toilet-81317.wav",
+				"*General/Resources/Sounds/Toilet/toilet-4-342246_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-4-342246.wav",
+				"*General/Resources/Sounds/Toilet/toilet-93500_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-93500.wav",
+				"*General/Resources/Sounds/Toilet/toilet-flush-29824_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-flush-29824.wav",
+				"*General/Resources/Sounds/Toilet/toilet-flush-40928_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-flush-40928.wav",
+				"*General/Resources/Sounds/Toilet/toilet-flush-67597_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-flush-67597.wav",
+				"*General/Resources/Sounds/Toilet/toilet-flush-106040_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-flush-106040.wav",
+				"*General/Resources/Sounds/Toilet/toilet-flush-sound-effect-221387_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-flush-sound-effect-221387.wav",
+				"*General/Resources/Sounds/Toilet/toilet-flushing-7059_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-flushing-7059.wav",
+				"*General/Resources/Sounds/Toilet/toilet-flushing-267114_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-flushing-267114.wav",
+				"*General/Resources/Sounds/Toilet/toilet-flushing-362033_combined.ahap",
+				"*General/Resources/Sounds/Toilet/toilet-flushing-362033.wav",
+			);
+		};
+		65D450962E1294F10031BF38 /* Exceptions for "FlushFrenzy" folder in "Copy Files" phase from "FlushFrenzy" target */ = {
+			isa = PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet;
+			buildPhase = 65D450952E1294DF0031BF38 /* CopyFiles */;
+			membershipExceptions = (
+				"*General/Resources/Fonts/Poetsen_One/Poetsen_One-OFL.txt",
+				"*General/Resources/Fonts/Poetsen_One/PoetsenOne-Regular.ttf",
+				"*General/Resources/Fonts/Sniglet/Sniglet-ExtraBold.ttf",
+				"*General/Resources/Fonts/Sniglet/Sniglet-OFL.txt",
+				"*General/Resources/Fonts/Sniglet/Sniglet-Regular.ttf",
+			);
+		};
+/* End PBXFileSystemSynchronizedGroupBuildPhaseMembershipExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		6583F2752E0ED9140003DEC1 /* FlushFrenzy */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				6583F28F2E0EDB270003DEC1 /* Exceptions for "FlushFrenzy" folder in "FlushFrenzy" target */,
+				65D450962E1294F10031BF38 /* Exceptions for "FlushFrenzy" folder in "Copy Files" phase from "FlushFrenzy" target */,
+				65B52B4C2E6D956800105217 /* Exceptions for "FlushFrenzy" folder in "Copy Files" phase from "FlushFrenzy" target */,
+				65B52B752E6D957700105217 /* Exceptions for "FlushFrenzy" folder in "Copy Files" phase from "FlushFrenzy" target */,
+				65B52B822E6D958300105217 /* Exceptions for "FlushFrenzy" folder in "Copy Files" phase from "FlushFrenzy" target */,
+				65B52BED2E6D959500105217 /* Exceptions for "FlushFrenzy" folder in "Copy Files" phase from "FlushFrenzy" target */,
+				6562633C2E8163FC007F7EF2 /* Exceptions for "FlushFrenzy" folder in "Copy Files" phase from "FlushFrenzy" target */,
+			);
+			path = FlushFrenzy;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6583F2702E0ED9140003DEC1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				65E555072EF74BA900C129A5 /* LinearShadow in Frameworks */,
+				65E5550D2EF74C6300C129A5 /* SoundRecorder in Frameworks */,
+				653BB95F2E14937D00ADAE9E /* MCEmojiPicker in Frameworks */,
+				65E5550A2EF74C2900C129A5 /* AudioWaveform in Frameworks */,
+				6520D21B2E9122AB0078DFB8 /* TelemetryDeck in Frameworks */,
+				65E555102EF74D0300C129A5 /* ButtonSlider in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6583F26A2E0ED9140003DEC1 = {
+			isa = PBXGroup;
+			children = (
+				6583F2752E0ED9140003DEC1 /* FlushFrenzy */,
+				65E555052EF74BA900C129A5 /* Frameworks */,
+				6583F2742E0ED9140003DEC1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6583F2742E0ED9140003DEC1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6583F2732E0ED9140003DEC1 /* FlushFrenzy.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		65E555052EF74BA900C129A5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6583F2722E0ED9140003DEC1 /* FlushFrenzy */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6583F27E2E0ED9160003DEC1 /* Build configuration list for PBXNativeTarget "FlushFrenzy" */;
+			buildPhases = (
+				6583F26F2E0ED9140003DEC1 /* Sources */,
+				6583F2702E0ED9140003DEC1 /* Frameworks */,
+				6583F2712E0ED9140003DEC1 /* Resources */,
+				65D450952E1294DF0031BF38 /* CopyFiles */,
+				6503DCA72E4E433600F4455D /* CopyFiles */,
+				6503DCBF2E4E435400F4455D /* CopyFiles */,
+				6503DCE92E4E436900F4455D /* CopyFiles */,
+				6503DD052E4E43B200F4455D /* CopyFiles */,
+				656263392E8163F0007F7EF2 /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				6583F2752E0ED9140003DEC1 /* FlushFrenzy */,
+			);
+			name = FlushFrenzy;
+			packageProductDependencies = (
+				653BB95E2E14937D00ADAE9E /* MCEmojiPicker */,
+				6520D21A2E9122AB0078DFB8 /* TelemetryDeck */,
+				65E555062EF74BA900C129A5 /* LinearShadow */,
+				65E555092EF74C2900C129A5 /* AudioWaveform */,
+				65E5550C2EF74C6300C129A5 /* SoundRecorder */,
+				65E5550F2EF74D0300C129A5 /* ButtonSlider */,
+			);
+			productName = FlushFrenzy;
+			productReference = 6583F2732E0ED9140003DEC1 /* FlushFrenzy.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6583F26B2E0ED9140003DEC1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					6583F2722E0ED9140003DEC1 = {
+						CreatedOnToolsVersion = 26.0;
+					};
+				};
+			};
+			buildConfigurationList = 6583F26E2E0ED9140003DEC1 /* Build configuration list for PBXProject "FlushFrenzy" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6583F26A2E0ED9140003DEC1;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				653BB95D2E14937D00ADAE9E /* XCRemoteSwiftPackageReference "MCEmojiPicker" */,
+				6520D2172E9122AB0078DFB8 /* XCRemoteSwiftPackageReference "SwiftSDK" */,
+				65E555022EF74AF500C129A5 /* XCLocalSwiftPackageReference "../../Packages/LinearShadow" */,
+				65E555082EF74C2900C129A5 /* XCLocalSwiftPackageReference "../../Packages/AudioWaveform" */,
+				65E5550B2EF74C6300C129A5 /* XCLocalSwiftPackageReference "../../Packages/SoundRecorder" */,
+				65E5550E2EF74D0300C129A5 /* XCLocalSwiftPackageReference "../../Packages/SwipeToDelete" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6583F2742E0ED9140003DEC1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6583F2722E0ED9140003DEC1 /* FlushFrenzy */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6583F2712E0ED9140003DEC1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6583F26F2E0ED9140003DEC1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		6583F27C2E0ED9160003DEC1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = M63HVY59D3;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6583F27D2E0ED9160003DEC1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = M63HVY59D3;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6583F27F2E0ED9160003DEC1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GB55SZZZ52;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FlushFrenzy/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Flush Frenzy";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.kids-games";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "You are trying to record a toilet sound - we need to use the microphone for this.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "You want to save this toilet to your Photos library. We need permission for this.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.daniel.FlushFrenzy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6583F2802E0ED9160003DEC1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = GB55SZZZ52;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = FlushFrenzy/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Flush Frenzy";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.kids-games";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "You are trying to record a toilet sound - we need to use the microphone for this.";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "You want to save this toilet to your Photos library. We need permission for this.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.daniel.FlushFrenzy;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6583F26E2E0ED9140003DEC1 /* Build configuration list for PBXProject "FlushFrenzy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6583F27C2E0ED9160003DEC1 /* Debug */,
+				6583F27D2E0ED9160003DEC1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6583F27E2E0ED9160003DEC1 /* Build configuration list for PBXNativeTarget "FlushFrenzy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6583F27F2E0ED9160003DEC1 /* Debug */,
+				6583F2802E0ED9160003DEC1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		65E555022EF74AF500C129A5 /* XCLocalSwiftPackageReference "../../Packages/LinearShadow" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/LinearShadow;
+		};
+		65E555082EF74C2900C129A5 /* XCLocalSwiftPackageReference "../../Packages/AudioWaveform" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/AudioWaveform;
+		};
+		65E5550B2EF74C6300C129A5 /* XCLocalSwiftPackageReference "../../Packages/SoundRecorder" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/SoundRecorder;
+		};
+		65E5550E2EF74D0300C129A5 /* XCLocalSwiftPackageReference "../../Packages/SwipeToDelete" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../../Packages/SwipeToDelete;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6520D2172E9122AB0078DFB8 /* XCRemoteSwiftPackageReference "SwiftSDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/TelemetryDeck/SwiftSDK";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.9.4;
+			};
+		};
+		653BB95D2E14937D00ADAE9E /* XCRemoteSwiftPackageReference "MCEmojiPicker" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/izyumkin/MCEmojiPicker";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.5;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6520D21A2E9122AB0078DFB8 /* TelemetryDeck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6520D2172E9122AB0078DFB8 /* XCRemoteSwiftPackageReference "SwiftSDK" */;
+			productName = TelemetryDeck;
+		};
+		653BB95E2E14937D00ADAE9E /* MCEmojiPicker */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 653BB95D2E14937D00ADAE9E /* XCRemoteSwiftPackageReference "MCEmojiPicker" */;
+			productName = MCEmojiPicker;
+		};
+		65E555062EF74BA900C129A5 /* LinearShadow */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 65E555022EF74AF500C129A5 /* XCLocalSwiftPackageReference "../../Packages/LinearShadow" */;
+			productName = LinearShadow;
+		};
+		65E555092EF74C2900C129A5 /* AudioWaveform */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = AudioWaveform;
+		};
+		65E5550C2EF74C6300C129A5 /* SoundRecorder */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SoundRecorder;
+		};
+		65E5550F2EF74D0300C129A5 /* ButtonSlider */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = ButtonSlider;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 6583F26B2E0ED9140003DEC1 /* Project object */;
+}
